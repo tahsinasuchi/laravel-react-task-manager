@@ -1,0 +1,366 @@
+#root {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+h2 {
+    color: #333;
+    margin-top: 30px;
+}
+
+
+/* Individual task card */
+
+.task-item {
+    background-color: #D3D3D3;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.task-item h3 {
+    margin-top: 0;
+    color: #90EE90;
+}
+
+.task-item p {
+    color: #666;
+}
+
+.task-item span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #d97706;
+    background-color: #fef3c7;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.status-completed {
+    color: #15803d;
+    background-color: #dcfce7;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.status-progress {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+/* Add Task Form */
+
+.task-form {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.task-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.task-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.task-form button {
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.task-form button:hover {
+    background: #1d4ed8;
+}
+
+
+/* Task list */
+
+.task-item {
+    background: #ffffff;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Task status layout */
+
+.task-status-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+}
+
+.task-status {
+    display: inline-block;
+    padding: 7px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-pending {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.status-completed {
+    color: #15803d;
+    background-color: #dcfce7;
+}
+
+.status-progress {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+}
+
+
+/* Status dropdown */
+
+.status-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-control label {
+    font-size: 14px;
+    color: #555;
+}
+
+.status-control select {
+    min-width: 145px;
+    padding: 9px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.status-control select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+@media (max-width: 600px) {
+    .task-status-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+.delete-button {
+    margin-top: 18px;
+    padding: 9px 18px;
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-button:hover {
+    background-color: #b91c1c;
+}
+
+.task-filters {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.task-filters input,
+.task-filters select {
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.task-filters input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.task-filters select {
+    min-width: 150px;
+}
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.edit-form input,
+.edit-form textarea,
+.edit-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.edit-form button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.edit-button:hover {
+    background-color: #1d4ed8;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin: 25px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card h3 {
+    font-size: 15px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.dashboard-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1e293b;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.completion-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.completion-card h3 {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.completion-card p {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #16a34a;
+    transition: width 0.3s ease;
+}
+
+.notification {
+    padding: 12px 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+}
+
+.notification.success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.notification.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.notification button {
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+}

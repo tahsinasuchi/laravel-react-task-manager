@@ -1,0 +1,26 @@
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Laravel dependencies
+/backend/vendor/
+
+# React dependencies
+/frontend/node_modules/
+
+# Build files
+/frontend/dist/
+
+# Laravel generated files
+/backend/storage/*.key
+/backend/bootstrap/cache/*.php
+
+# Logs
+*.log
+
+# Mac and editor files
+.DS_Store
+.idea/
+.vscode/
